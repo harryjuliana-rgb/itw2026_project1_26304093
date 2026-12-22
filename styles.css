@@ -193,9 +193,9 @@ main .bento .item {
 }
 
 main .gallery {
-  column-count: 4;
-  column-gap: 16px;
-  padding: 20px;
+  column-count: 3;
+  column-gap: 24px;
+  padding: 20px 30px;
   text-align: center;
 }
 
@@ -209,7 +209,7 @@ main .gallery h3 {
 
 main .gallery .photo-item {
   width: 100%;
-  margin: 0 0 16px;
+  margin: 0 0 24px;
   break-inside: avoid;
   display: inline-block;
   background-color: #1e293b;
