@@ -308,3 +308,84 @@ main .project1 .tiga {
  grid-column: start / end;
 }
 
+main .contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin-top: 60px;
+  padding: 40px 20px;
+}
+
+main .contact-heading {
+  max-width: 650px;
+  text-align: center;
+}
+
+main .contact-heading h2 {
+  margin-bottom: 10px;
+}
+
+main .contact-info {
+  width: min(100%, 900px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+main .contact-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 18px;
+  color: #f8fafc;
+  background: rgba(30, 41, 59, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 14px;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+main .contact-card:hover {
+  transform: translateY(-5px);
+  border-color: #60a5fa;
+  background: rgba(51, 65, 85, 0.95);
+}
+
+main .contact-logo {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  fill: currentColor;
+}
+
+main .contact-detail {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+main .contact-detail span {
+  color: #bfdbfe;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+main .contact-detail strong {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  main .contact-info {
+    grid-template-columns: 1fr;
+  }
+
+  main .contact-card {
+    width: 100%;
+  }
+}
+
