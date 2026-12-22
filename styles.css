@@ -88,7 +88,7 @@
 }
 
 .hero-wrap .hero-text p {
-  font-size: 12px;
+  font-size: 16px;
   margin-bottom: 20px;
 }
 
@@ -100,7 +100,7 @@
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 16px;
   margin: 20px auto;
-  margin-top: 50px;
+  margin-top: 20px;
   max-width: 400px;
   transform-style: preserve-3d;
   transform: perspective(900px) rotateX(var(--rotate-x, 0deg)) rotateY(var(--rotate-y, 0deg));
@@ -152,10 +152,11 @@ main .wrap-about {
   align-items: center;
   text-align: center;
   padding: 20px;
+  margin-top: 20px;
 }
 
 main .bento {
-  margin-top: 60px;
+  margin-top: 20px;
   width: min(100%, 900px);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -238,3 +239,72 @@ main .gallery .photo-info {
   padding: 15px;
   box-sizing: border-box;
 }
+
+main .project {
+  margin-top: 60px;
+  padding: 15px 20px;
+}
+
+main .project h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+main .project .project-list {
+  background-color: #160574;
+  border: 4px dashed #ffffff;
+  padding: 20px 10px;
+  margin-bottom: 20px;
+  display: grid;
+  border-radius: 8px;
+}
+
+main .satu {
+  background-color: #BADA55;
+  color: #333;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+main .dua {
+  background-color: #ff0000;
+  color: #01063cea;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+main .tiga {
+  background-color: #3b82f6;
+  color: #000000;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+main .project1 {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+main .project1 .satu {
+  grid-column: 1 / 3;
+}
+
+main .project1 .dua{
+  grid-row: span 2;
+}
+
+main .project1 .tiga {
+  grid-column: 1 / 2;
+}
+
+.project-card2 {
+  grid-template-columns: [start] 1fr [middle] 1fr [end];
+}
+
+.project-card2 .satu {
+ grid-column: start / end;
+}
+
