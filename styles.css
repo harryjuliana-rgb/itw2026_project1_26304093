@@ -152,17 +152,19 @@
 
 
 main .wrap-about {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: minmax(0, 900px);
+  justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 20px 130px;
+  width: 100%;
+  padding: 20px clamp(16px, 5vw, 80px);
   margin-top: 20px;
 }
 
 main .bento {
   margin-top: 20px;
-  width: min(100%, 900px);
+  width: 100%;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-template-areas:
@@ -196,6 +198,30 @@ main .bento .item {
   box-sizing: border-box;
   padding: 20px;
   border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  main .wrap-about {
+    padding: 20px 16px;
+  }
+
+  main .wrap-about > h2 {
+    font-size: clamp(20px, 6vw, 28px);
+  }
+
+  main .bento {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "sidebar"
+      "content";
+    grid-auto-rows: auto;
+  }
+
+  main .bento .item {
+    min-height: 120px;
+    padding: 18px 16px;
+  }
 }
 
 main .gallery {
